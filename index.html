@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Landing</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="movil.css">
+    <script src="carousel.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css">
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/imagehover.css/2.0.0/css/imagehover.min.css" />
+
+
+</head>
+<body class="ancho">
+    
+    <header class="header ancho">
+    <div class="container-header ancho">
+        <div class="logo">
+            <img src="logo.png" alt="Logo">
+        </div>
+
+        <nav class="nav">
+            <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+            <ul id="nav-list">
+                <li><a href="#slider">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#blogs">Blogs</a></li>
+                <li><a class="btn-appointment" href="#appointment">Book Appointment</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header> 
+
+<!-- menu movil -->
+<div id="mobile-menu" class="mobile-menu">
+    <div class="mobile-header">
+        <img src="logo.png" class="mobile-logo">
+        <span id="btn-close" class="close-mobile">&times;</span>
+    </div>
+
+    <ul class="mobile-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#blogs">Blogs</a></li>
+        <li><a class="btn-appointment" href="#appointment">Book Appointment</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</div>
+
+
+<section id="slider">
+    <div class="slides">
+        <div class="slide">
+            <img src="slider-1.jpg">
+            <div class="info">
+                <h4>BEST AIR CONDITIONING SERVICES</h4>
+                <h1>Air Conditioning<br>Installation</h1>
+                <p>AIR CONDITIONING SERVICES ENCOMPASS A WIDE RANGE OF ACTIVITIES RELATED TO THE INSTALLATION, MAINTENANCE, REPAIR, AND REPLACEMENT OF ACS.</p>
+                <span class="tel">+1 1234 56 780</span>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="slider-2.jpg">
+            <div class="info">
+                <h4>FULL MAINTENANCE SERVICES</h4>
+                <h1>AC Repair<br>Specialists</h1>
+                <p>WE PROVIDE DIAGNOSTICS, CLEANING AND PARTS REPLACEMENT FOR ALL TYPES OF AC UNITS.</p>
+                <span class="tel">+1 1234 56 780</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="flecha izq">&#10094;</div>
+    <div class="flecha der">&#10095;</div>
+    <div class="indicadores">
+    <span class="dot activo-dot"></span>
+    <span class="dot"></span>
+</div>
+</section>
+
+<section id="services" class="servicios ancho">
+
+    <div class="servicios-titulo">
+        <div class="circulo"></div>
+        <h2>Air conditioning Services</h2>
+        <p>AIR CONDITIONING SERVICES ENCOMPASS A WIDE RANGE OF ACTIVITIES</p>
+    </div>
+
+    <!-- Servicios -->
+    <div class="servicios-grid">
+        
+        <div class="servicio-item fade-element">
+            <img src="s1.svg" class="icono-servicio" alt="">
+            <h3>AC Installation</h3>
+            <p>New AC construction or replacement, ensuring proper techniques and building code compliance.</p>
+        </div>
+
+        <div class="servicio-item fade-element">
+            <img src="s2.svg" class="icono-servicio" alt="">
+            <h3>AC Repair</h3>
+            <p>Addressing localized damage or leaks, replacing damaged materials to prevent further issues.</p>
+        </div>
+
+        <div class="servicio-item fade-element">
+            <img src="s3.svg" class="icono-servicio" alt="">
+            <h3>AC Maintenance</h3>
+            <p>Regular inspections, repair and cleaning, to maintain AC integrity and prevent major problems.</p>
+        </div>
+
+    </div>
+</section>
+
+    <!-- señor -->
+<section id="about" class="about ancho">
+    <div class="about-contenedor">
+
+        <div class="about-imagen">
+            <div class="figura"></div>
+            <img src="about.jpg" alt="">
+        </div>
+
+        <div class="about-texto">
+
+            <div class="titulo-about">
+                <div class="circulo-about"></div>
+                <h2>Your Trusted Partner for Air Conditioning Excellence</h2>
+            </div>
+
+            <h4 class="subtitulo">UNWAVERING EXPERTISE, UNCOMPROMISING QUALITY,<br>UNPARALLELED CUSTOMER CARE</h4>
+
+            <p class="descripcion">
+                Air conditioning services encompass a wide range of activities related to the
+                installation, maintenance, repair, and replacement of ACs.
+            </p>
+
+            <h3 class="why">Why Us?</h3>
+
+            <ul class="lista-about">
+                <li>Identify Your Strengths</li>
+                <li>Understand Your Target Audience</li>
+                <li>Tailor Your Message</li>
+                <li>Communicate Your Passion</li>
+            </ul>
+
+        </div>
+    </div>
+</section>
+
+<!-- team -->
+<section id="team" class="team-seccion ancho">
+    <div class="team-texto">
+        <div class="circulo-team"></div>
+        <h2>Our Team</h2>
+        <h4>MEET THE ENTIRE TEAM</h4>
+        <p>
+            Our team is the heart of our company, a dedicated group of professionals who bring their expertise, passion,
+            and commitment to every project. We are a diverse team of experienced Air conditioning specialists,
+            each with a unique set of skills and a shared dedication to providing exceptional service.
+        </p>
+    </div>
+
+    <div class="team-imagenes">
+
+    <figure class="item imghvr-shutter-in-vert">
+        <img src="team-1.jpg" alt="">
+        <figcaption>
+            <h3>David Warner</h3>
+            <p>AC Contractor</p>
+        </figcaption>
+    </figure>
+
+    <figure class="item imghvr-shutter-in-vert">
+        <img src="team-2.jpg" alt="">
+        <figcaption>
+            <h3>Ana Torres</h3>
+            <p>Installation Specialist</p>
+        </figcaption>
+    </figure>
+
+    <figure class="item imghvr-shutter-in-vert">
+        <img src="team-3.jpg" alt="">
+        <figcaption>
+            <h3>Mark Stevens</h3>
+            <p>Maintenance Expert</p>
+        </figcaption>
+    </figure>
+
+    <figure class="item imghvr-shutter-in-vert">
+        <img src="team-4.jpg" alt="">
+        <figcaption>
+            <h3>Lucía Ramos</h3>
+            <p>Technical Engineer</p>
+        </figcaption>
+    </figure>
+
+    <figure class="item imghvr-shutter-in-vert">
+        <img src="team-5.jpg" alt="">
+        <figcaption>
+            <h3>Sandra Vega</h3>
+            <p>Operations Manager</p>
+        </figcaption>
+    </figure>
+
+    <figure class="item imghvr-shutter-in-vert">
+        <img src="team-6.jpg" alt="">
+        <figcaption>
+            <h3>John Miller</h3>
+            <p>AC Installer</p>
+        </figcaption>
+    </figure>
+
+</div>
+
+</section> 
+
+<!-- galeria -->
+ <section id="gallery" class="galeria-section ancho">
+    <header class="galeria-header">
+        <div class="circulo-galeria"></div>
+        <h2>Our Gallery</h2>
+        <p class="subtitulo-galeria">WE HAVE BEST AC IMAGES COLLECTIONS</p>
+    </header>
+
+    <nav class="galeria-tabs">
+        <button class="tab_btn activo" data-tab="all">All</button>
+        <button class="tab_btn" data-tab="repairing">Repairing</button>
+        <button class="tab_btn" data-tab="installation">Installation</button>
+        <button class="tab_btn" data-tab="maintenance">Maintenance</button>
+        <button class="tab_btn" data-tab="replacement">Replacement</button>
+    </nav>
+
+    <section class="galeria-grid">
+
+        <article class="item all repairing">
+            <figure>
+                <a data-fancybox="galeria" href="gallery-1.jpg">
+                    <img src="gallery-1.jpg" alt="AC Repair">
+                </a>
+            </figure>
+        </article>
+
+        <article class="item all installation">
+            <figure>
+                <a data-fancybox="galeria" href="gallery-2.jpg">
+                    <img src="gallery-2.jpg" alt="Installation">
+                </a>
+            </figure>
+        </article>
+
+        <article class="item all installation">
+            <figure>
+                <a data-fancybox="galeria" href="gallery-3.jpg">
+                    <img src="gallery-3.jpg" alt="Installation">
+                </a>
+            </figure>
+        </article>
+
+        <article class="item all maintenance">
+            <figure>
+                <a data-fancybox="galeria" href="gallery-4.jpg">
+                    <img src="gallery-4.jpg" alt="Maintenance">
+                </a>
+            </figure>
+        </article>
+
+        <article class="item all repairing">
+            <figure>
+                <a data-fancybox="galeria" href="gallery-5.jpg">
+                    <img src="gallery-5.jpg" alt="AC Repair">
+                </a>
+            </figure>
+        </article>
+
+        <article class="item all replacement">
+            <figure>
+                <a data-fancybox="galeria" href="gallery-6.jpg">
+                    <img src="gallery-6.jpg" alt="Replacement">
+                </a>
+            </figure>
+        </article>
+
+    </section>
+</section>
+
+<!-- carrusel -->
+<section id="testimonials" class="testimonials ancho">
+
+    <header class="testi-header">
+        <div class="testi-circle"></div>
+        <h2>Testimonials</h2>
+        <p>PEOPLE LOVE US</p>
+    </header>
+
+<div class="testi-view">
+    <div class="testi-track">
+
+        <article class="testi-card">
+            <img src="testimonial-4.jpg" class="testi-photo" alt="">
+            <div class="testi-box">
+                Great Support, I would just like to say thank you for your prompt and effective service,
+                for your friendly and professional support staff! I will recommend your expert company to all my friends.
+            </div>
+            <h3>William Hoy</h3>
+            <div class="stars">★★★★★</div>
+        </article>
+
+        <article class="testi-card">
+            <img src="testimonial-3.jpg" class="testi-photo" alt="">
+            <div class="testi-box">
+                Wow Very Nice Team, I'm so happy with your service. You managed to exceed my expectations!
+                You guys are very efficient and I will refer more people and my social media to your company!
+            </div>
+            <h3>Sara William</h3>
+            <div class="stars">★★★★★</div>
+        </article>
+
+        <article class="testi-card">
+            <img src="testimonial-2.jpg" class="testi-photo" alt="">
+            <div class="testi-box">
+                Thank you very much. Very Awesome Template. I’m impressed with your service.
+                I’ve already told my friends about your template and your quick response,
+                Very Good template thanks again!
+            </div>
+            <h3>Elizabeth Will</h3>
+            <div class="stars">★★★★★</div>
+        </article>
+
+        <article class="testi-card">
+            <img src="testimonial-2.jpg" class="testi-photo" alt="">
+            <div class="testi-box">
+                Thank you very much. Very Awesome Template. I’m impressed with your service.
+                I’ve already told my friends about your template and your quick response,
+                Very Good template thanks again!
+            </div>
+            <h3>Elizabeth Will</h3>
+            <div class="stars">★★★★★</div>
+        </article>
+
+        <article class="testi-card">
+            <img src="testimonial-3.jpg" class="testi-photo" alt="">
+            <div class="testi-box">
+                Wow Very Nice Team, I'm so happy with your service. You managed to exceed my expectations!
+                You guys are very efficient and I will refer more people and my social media to your company!
+            </div>
+            <h3>Sara William</h3>
+            <div class="stars">★★★★★</div>
+        </article>
+
+        <article class="testi-card">
+            <img src="testimonial-4.jpg" class="testi-photo" alt="">
+            <div class="testi-box">
+                Great Support, I would just like to say thank you for your prompt and effective service,
+                for your friendly and professional support staff! I will recommend your expert company to all my friends.
+            </div>
+            <h3>William Hoy</h3>
+            <div class="stars">★★★★★</div>
+        </article>
+
+        </div>
+</div>
+
+    <div class="testi-arrows">
+    <button id="testi-prev" class="testi-arrow"><i class="fa-solid fa-chevron-left"></i></button>
+    <button id="testi-next" class="testi-arrow"><i class="fa-solid fa-chevron-right"></i></button>
+</div>
+</section>
+
+<!-- parall -->
+ <section class="parallax-section">
+    <div class="parallax-overlay"></div>
+
+    <div class="parallax-content ancho">
+
+        <div class="par-left">
+            <h2>24/7 SERVICES</h2>
+            <p>
+                Air conditioning services encompass a wide range of activities related to the installation,
+                maintenance, repair, and replacement of ACs.
+            </p>
+            <h3>+1 1234 56 780</h3>
+        </div>
+
+        <div class="par-right">
+            <div class="offer-box">
+                <h3>Best Offer!</h3>
+                <p class="sub">Sunday Deal 50% Off<span>UPTO</span></p>
+                <p class="note">*Installation, maintenance, repair, and replacement of ACs.</p>
+                <a class="btn-offer" id="open-video">Book Now</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- blog -->
+<section id="blogs" class="blog-section ancho">
+
+    <header class="blog-header">
+        <div class="blog-circle"></div>
+        <h2>Our Blog</h2>
+        <p>Read Our Latest News</p>
+    </header>
+
+    <div class="blog-grid">
+
+        <article class="blog-card">
+            <div class="blog-image">
+                <span class="blog-date">October 10, 2024</span>
+                <img src="blog-1.jpg" alt="Air Conditioning Tips">
+            </div>
+
+            <div class="blog-content">
+                <h3>Air Conditioning Tips for Summer</h3>
+                <p>
+                    Explore the crucial role of regular AC maintenance in protecting your home...
+                </p>
+                <a href="#" class="blog-link">Read Story</a>
+            </div>
+        </article>
+
+        <article class="blog-card">
+            <div class="blog-image">
+                <span class="blog-date">November 11, 2024</span>
+                <img src="blog-2.jpg" alt="Air Conditioning Tips">
+            </div>
+
+            <div class="blog-content">
+                <h3>Air Conditioning Tips for Summer</h3>
+                <p>
+                    Explore the crucial role of regular AC maintenance in protecting your home...
+                </p>
+                <a href="#" class="blog-link">Read Story</a>
+            </div>
+        </article>
+
+        <article class="blog-card">
+            <div class="blog-image">
+                <span class="blog-date">December 12, 2024</span>
+                <img src="blog-3.jpg" alt="Air Conditioning Tips">
+            </div>
+
+            <div class="blog-content">
+                <h3>Air Conditioning Tips for Summer</h3>
+                <p>
+                    Explore the crucial role of regular AC maintenance in protecting your home...
+                </p>
+                <a href="#" class="blog-link">Read Story</a>
+            </div>
+        </article>       
+    </div>
+
+</section>
+
+<!-- patrocinadores -->
+ <section class="partners-section ancho">
+
+    <div class="partners-grid">
+        <div class="partner-item">
+            <img src="c-1.jpg" alt="Partner 1">
+        </div>
+        <div class="partner-item">
+            <img src="c-2.jpg" alt="Partner 2">
+        </div>
+        <div class="partner-item">
+            <img src="c-3.jpg" alt="Partner 3">
+        </div>
+        <div class="partner-item">
+            <img src="c-4.jpg" alt="Partner 4">
+        </div>
+        <div class="partner-item">
+            <img src="c-5.jpg" alt="Partner 5">
+        </div>
+        <div class="partner-item">
+            <img src="c-6.jpg" alt="Partner 6">
+        </div>
+    </div>
+
+</section>
+
+<!-- descarga app-->
+ <section class="app-section">
+    <p class="app-subtitle">The best way to get news on the go</p>
+    <h2 class="app-title">Download the Air Conditioning App.</h2>
+
+    <div class="app-buttons">
+        <a href="#" class="app-btn">
+            <img src="google.png" alt="Get it on Google Play">
+        </a>
+
+        <a href="#" class="app-btn">
+            <img src="ios.png" alt="Download on the App Store">
+        </a>
+    </div>
+</section>
+
+<!-- faq -->
+<section id="faq" class="faq-section ancho">
+    <header class="faq-header">
+        <h2>FAQ - Common Questions</h2>
+        <p>Quick answers about our AC services</p>
+    </header>
+
+    <div class="faq-accordion">
+
+        <div class="accordion-item">
+            <button class="accordion-title">
+                How often should I service my AC?
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+            <div class="accordion-content">
+                <p>We recommend a full inspection and maintenance at least once a year, ideally before summer.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-title">
+                Do you offer emergency 24/7 service?
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+            <div class="accordion-content">
+                <p>Yes, our technicians are available 24/7 for urgent repairs and AC failures.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-title">
+                Can you work with any AC brand?
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+            <div class="accordion-content">
+                <p>We work with most major AC brands and models, both residential and commercial.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- contactanos-->
+ <section id="contact" class="contact-section ancho">
+
+    <header class="contact-header">
+        <div class="contact-circle"></div>
+        <h2>Contact us</h2>
+        <p>Get in touch with us 24/7</p>
+    </header>
+
+    <div class="contact-container">
+
+        <!-- el formu -->
+        <form class="contact-form">
+
+            <div class="row">
+                <input type="text" placeholder="Name*" required>
+                <input type="email" placeholder="Email*" required>
+            </div>
+
+            <input type="text" class="full" placeholder="Subject">
+
+            <textarea class="full" placeholder="Write Your Message*" required></textarea>
+
+            <button type="submit" class="contact-btn">Send Message</button>
+        </form>
+
+        <!-- info-->
+        <div class="contact-info">
+            <h4>Address:</h4>
+            <p><i class="fa-solid fa-map-location-dot"></i> 11 West Town, 12345, United States</p>
+            <a href="#" class="contact-link">Get Directions</a>
+
+            <h4>Phone:</h4>
+            <p><i class="fa-solid fa-phone"></i> +1 1234 56 789</p>
+            <p><i class="fa-solid fa-phone"></i> +1 1234 56 780</p>
+
+            <h4>Email:</h4>
+            <p><i class="fa-solid fa-envelope"></i> info@example.com</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- footer-->
+<footer class="footer-section footer-parallax">
+    <div class="footer-content ancho">
+
+        <div class="footer-col">
+            <img src="logo.png" class="footer-logo">
+            <p class="footer-text">
+                Air conditioning services encompass a wide range of activities…
+            </p>
+
+            <div class="footer-social">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+        </div>
+
+        <div class="footer-col footer-links">
+            <h3>Useful Links</h3>
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+            <a href="#">Our Reviews</a>
+            <a href="#">FAQs</a>
+            <a href="#">Our Team</a>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contact:</h3>
+            <p><i class="fa-solid fa-map"></i> 11 West Town…</p>
+            <p><i class="fa-solid fa-phone"></i> +1 1234 56 789</p>
+            <p><i class="fa-solid fa-envelope"></i> info@example.com</p>
+        </div>
+
+    </div>
+</footer>
+
+<div class="footer-bottom">
+    <div class="ancho">
+        <span>Proyecto Final - @Jared Cano</span>
+        <span>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Contact</a>
+        </span>
+    </div>
+</div>
+
+<!-- funcion para slide -->
+<script>
+    var index = 0;
+    var slides = document.querySelector('.slides');
+    var dots = document.querySelectorAll('.dot');
+
+    function actualizar() {
+        slides.style.left = -(index * 100) + '%';
+        dots.forEach(d => d.classList.remove('activo-dot'));
+        dots[index].classList.add('activo-dot');
+    }
+
+    document.querySelector('.der').onclick = function() {
+        index++;
+        if (index > 1) index = 0;
+        actualizar();
+    }
+
+    document.querySelector('.izq').onclick = function() {
+        index--;
+        if (index < 0) index = 1;
+        actualizar();
+    }
+
+    // click directo en las bolitas
+    dots.forEach((d, i) => {
+        d.onclick = function() {
+            index = i;
+            actualizar();
+        };
+    });
+</script>
+
+<!-- funcion tabs -->
+<script>
+$(".galeria-grid article").addClass("mostrar");
+$(".tab_btn").click(function () {
+
+    $(".tab_btn").removeClass("activo");
+    $(this).addClass("activo");
+
+    let categoria = $(this).data("tab");
+
+    if (categoria === "all") {
+
+        $(".galeria-grid .item").hide().fadeIn(300);
+
+    } else {
+
+        $(".galeria-grid .item").hide();
+        $(".galeria-grid ." + categoria).hide().fadeIn(300);
+
+    }
+
+});
+</script>
+
+<!-- funcion sandwich -->
+<script>
+$(document).ready(function(){
+
+    // abrir menú
+    $("#hamburger").click(function(){
+        $(this).toggleClass("active");
+        $("#mobile-menu").toggleClass("open");
+    });
+
+    // cerrar menú
+    $("#btn-close, #mobile-menu a").click(function(){
+        $("#mobile-menu").removeClass("open");
+        $("#hamburger").removeClass("active");
+    });
+
+});
+</script>
+
+<!-- animate -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    const elements = document.querySelectorAll(".fade-element");
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+                entry.target.classList.add("visible", "animate__animated", "animate__fadeInUp");
+                observer.unobserve(entry.target); // se anima solo 1 vez
+            }
+
+        });
+    }, { threshold: 0.2 });
+
+    elements.forEach(el => observer.observe(el));
+
+});
+</script>
+
+<!-- acordeon -->
+<script>
+$(function(){
+
+    $(".accordion-title").on("click", function(){
+
+        const item = $(this).closest(".accordion-item");
+        const content = item.find(".accordion-content");
+
+        // Cierra los demás
+        $(".accordion-item").not(item).removeClass("open")
+                             .find(".accordion-content").slideUp(200);
+
+        // Alterna el actual
+        item.toggleClass("open");
+        content.stop(true, true).slideToggle(200);
+    });
+
+});
+</script>
+
+
+<!-- Modal -->
+<div id="videoModal" class="video-modal">
+    <div class="video-content">
+
+        <span id="closeModal" class="close-video">&times;</span>
+
+        <iframe id="videoFrame" 
+            src="" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+        </iframe>
+
+    </div>
+</div>
+
+<!-- funcion video -->
+<script>
+document.getElementById("open-video").addEventListener("click", function(e) {
+    e.preventDefault();
+
+    const modal = document.getElementById("videoModal");
+    const frame = document.getElementById("videoFrame");
+
+    // cargar video
+    frame.src = "https://www.youtube.com/embed/UV3pWBBrKXY?autoplay=1";
+
+    modal.classList.add("active");
+});
+
+// cerrar modal
+document.getElementById("closeModal").addEventListener("click", function() {
+    const modal = document.getElementById("videoModal");
+    const frame = document.getElementById("videoFrame");
+
+    modal.classList.remove("active");
+    frame.src = ""; // detener video
+});
+
+// cerrar si clic fuera del modal
+document.getElementById("videoModal").addEventListener("click", function(e) {
+    if (e.target === this) {
+        this.classList.remove("active");
+        document.getElementById("videoFrame").src = "";
+    }
+});
+</script>
+
+<script>
+$(document).ready(function(){
+
+    // Mostrar botón cuando bajan 200px
+    $(window).scroll(function(){
+        if($(this).scrollTop() > 200){
+            $("#btn-up").addClass("show");
+        } else {
+            $("#btn-up").removeClass("show");
+        }
+    });
+
+    // Animación al subir
+    $("#btn-up").click(function(){
+        $("html, body").animate({ scrollTop: 0 }, 700);
+    });
+
+});
+</script>
+
+
+<!-- ancla -->
+<div id="btn-up">
+    <i class="fa-solid fa-chevron-up"></i>
+</div>
+
+
+</body>
+</html>
